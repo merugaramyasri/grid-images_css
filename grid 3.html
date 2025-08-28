@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .parent{
+            display: grid;
+            width: 100%;
+            height: 100vh;
+            gap: 20px;
+            grid-template-areas: 
+            'img1 img2 img3 img4 img4'
+            'img5 img6 img3 img7 img7'
+            'img8 img6 img9 img7 img7';
+        }
+        .parent >img{
+            object-fit: cover;
+            width: 100%;
+            height: 100%;
+        }
+        .img1{
+            grid-area: img1;
+           /* width: 900px;
+            height: 900px;*/
+        }
+        .img2{
+            grid-area: img2;
+           /* width: 900px;
+            height: 900px;*/
+        }
+        .img3{
+            grid-area: img3;
+            /*width: 900px;
+            height: 1800px;*/
+        }
+        .img4{
+            grid-area: img4;
+            /*width: 1800px;
+            height: 900px;*/
+        }
+        .img5{
+            grid-area: img5;
+           /* width: 900px;
+            height: 900px;*/
+        }
+        .img6{
+            grid-area: img6;
+           /* width: 900px;
+            height: 1800px;*/
+        }
+        .img7{
+            grid-area: img7;
+           /* width: 1800px;
+            height: 1800px;*/
+        }
+        .img8{
+            grid-area: img8;
+           /* width: 900px;
+            height: 900px;*/
+        }
+        .img9{
+            grid-area: img9;
+            /*width: 900px;
+            height: 900px;*/
+        }
+    </style>
+</head>
+<body>
+    <div class="parent">
+        <img src="https://selectregistry.com/wp-content/uploads/2016/03/The-Palmer-House-Garden-1-W-TAG.jpg" alt="" class="img1">
+        <img src="https://img2.10bestmedia.com/Images/Photos/380636/GettyImages-611102194_54_990x660.jpg?auto=webp&width=3840&quality=75" alt="" class="img2">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScBwrvJEP-9tg3b3yNF4k0dfRkc7HzFc-Jlg&s" alt="" class="img3">
+        <img src="https://www.shrineyatra.com/wp-content/uploads/2024/09/beautiful-places-in-india.webp" alt="" class="img4">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtggd4Q4DukqPGU8q57sgKK6K3KryuqltGbA&s" alt="" class="img5">
+        <img src="https://static.toiimg.com/photo/msid-106381172,width-96,height-65.cms" alt="" class="img6">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsFVa7i1IWLnKuBmVCu7wmzOBLwhnImETODw&s" alt="" class="img7">
+        <img src="https://cdn.pixabay.com/photo/2020/10/13/12/40/sunset-5651760_1280.jpg" alt="" class="img8">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSkxM7bqUhVW4EaLOR21oEaV0sj7bb05kCNDg&s" alt="" class="img9">
+    </div>
+</body>
+</html>
